@@ -1,0 +1,10 @@
+# Ignore the virtual environment
+mcp_client_env/
+
+# Ignore Python cache files
+__pycache__/
+*.pyc
+
+# Ignore OS system files
+.DS_Store
+Thumbs.db
